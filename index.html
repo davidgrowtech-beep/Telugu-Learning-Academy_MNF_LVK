@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Telugu Skill Learning Academy</title>
+<meta name="description" content="Telugu Skill Learning Academy: easy, step by step educational lessons in Telugu on Telegram.">
 <link rel="preconnect" href="https://connect.facebook.net">
 <style>
 :root{--ink:#14104a;--bg:#f3f1ff;--a:#5b2ee6;--gold:#ffc62e}
@@ -23,15 +24,13 @@ small{display:block;opacity:.75}
 .ad{display:inline-block;margin:8px;padding:7px 16px;border:1px solid var(--a);border-radius:30px;color:var(--a);font-size:.82rem;text-decoration:none;background:#fff}
 footer{background:var(--ink);color:#e8e5ff;padding:18px;font-size:.82rem}
 .bar{position:fixed;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(243,241,255,.95)}
-button{font:inherit;cursor:pointer;width:100%;max-width:440px;border:0;border-radius:50px;padding:14px;font-weight:800;background:var(--gold);color:var(--ink);box-shadow:0 6px 22px rgba(255,160,0,.55)}
+.join{display:block;margin:0 auto;text-decoration:none;font:inherit;cursor:pointer;width:100%;max-width:440px;border:0;border-radius:50px;padding:14px;font-weight:800;background:var(--gold);color:var(--ink);box-shadow:0 6px 22px rgba(255,160,0,.55)}
 .join{animation:swing 2.2s ease-in-out infinite;transform-origin:50% 0}
-button:focus-visible,a:focus-visible{outline:3px solid #0b8f8a;outline-offset:3px}
-.sheet{position:fixed;inset:0;background:rgba(10,8,40,.7);display:flex;align-items:flex-end;justify-content:center;z-index:5}
-.sheet[hidden]{display:none}
-.sheet div{background:#fff;width:100%;max-width:480px;border-radius:24px 24px 0 0;padding:22px 18px calc(22px + env(safe-area-inset-bottom))}
-.sheet p{margin-bottom:14px}
-.x{background:none;box-shadow:none;font-weight:400;padding:10px}
-.hp{position:absolute;left:-9999px}
+a:focus-visible{outline:3px solid #0b8f8a;outline-offset:3px}
+.note{margin:14px auto 0;max-width:440px;font-size:.92rem}
+.credit{padding:14px 0 4px}
+.credit .ad{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.05);box-shadow:0 0 0 6px rgba(91,46,230,.14)}}
 @keyframes flow{50%{background-position:100% 50%}}
 @keyframes swing{0%,60%,100%{transform:rotate(0)}10%{transform:rotate(3deg)}20%{transform:rotate(-3deg)}30%{transform:rotate(2deg)}40%{transform:rotate(-2deg)}50%{transform:rotate(1deg)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
@@ -44,7 +43,8 @@ button:focus-visible,a:focus-visible{outline:3px solid #0b8f8a;outline-offset:3p
   <p>కొత్త నైపుణ్యాలను సులభంగా నేర్చుకోండి<br>Learn new skills the simple way</p>
 </header>
 
-<div style="padding:22px 16px 0"><button class="join" type="button">Telegram లో చేరండి | Join on Telegram</button></div>
+<div style="padding:22px 16px 0"><a class="join" href="https://t.me/+mcTOVuHbA1s3YTZl">Telegram లో చేరండి | Join on Telegram</a>
+<p class="note">Telegram లో "Request to Join" నొక్కితేనే మీ అభ్యర్థన పూర్తవుతుంది.<small>Your request is complete only after you tap "Request to Join" in Telegram.</small></p></div>
 
 <main>
   <h2>మీరు ఏమి నేర్చుకుంటారు | What you will learn</h2>
@@ -53,73 +53,46 @@ button:focus-visible,a:focus-visible{outline:3px solid #0b8f8a;outline-offset:3p
     <li>సులభమైన విద్యా పాఠాలు<small>Easy educational lessons</small></li>
     <li>నేర్చుకునే అలవాటు<small>Building a regular learning habit</small></li>
   </ul>
-  <p>Telegram లో "Request to Join" నొక్కితేనే మీ అభ్యర్థన పూర్తవుతుంది.<small>Your request is complete only after you tap "Request to Join" in Telegram.</small></p>
-  <a class="hp" href="#" id="hp" tabindex="-1" aria-hidden="true">join</a>
 </main>
 
-<div style="padding:4px"><a class="ad" href="https://t.me/srsagency" target="_blank" rel="noopener">Advertised by : SRS Marketing Agency</a></div>
 <footer>
   <p>ఈ వేదిక విద్యా ప్రయోజనాల కోసం మాత్రమే. ఎలాంటి పెట్టుబడి సిఫార్సు చేయబడదు.</p>
   <p>This platform is only for educational purposes. We do not recommend any investment.</p>
 </footer>
+<div class="credit"><a class="ad" href="https://t.me/srsagency" target="_blank" rel="noopener">Advertised by : SRS Marketing Agency</a></div>
 
-<div class="bar"><button class="join" id="open">Telegram లో చేరండి | Join on Telegram</button></div>
-
-<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-label="Confirm">
-  <div>
-    <p><b>మీరు మా Telegram ఛానెల్‌లో చేరాలనుకుంటున్నారా?</b><small>Do you want to join our Telegram channel?</small></p>
-    <button id="yes">అవును, చేరుతాను | Yes, I want to join</button>
-    <button class="x" id="no">ఇప్పుడు వద్దు | Not now</button>
-  </div>
-</div>
+<div class="bar"><a class="join" href="https://t.me/+mcTOVuHbA1s3YTZl">Telegram లో చేరండి | Join on Telegram</a></div>
 
 <script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
 (function(){
-var PIXEL="1453131946902024";
-var LINK=["https://","t.me/","+mcTOVuHb","A1s3YTZl"].join("");
-var KEY="lead_"+PIXEL;
-var bot=navigator.webdriver===true||/bot|crawl|spider|headless|phantom|puppeteer|playwright|lighthouse/i.test(navigator.userAgent);
-var seen=0,openedAt=0,downAt=0,sent=false;
+var PIXEL="1453131946902024",KEY="lead_"+PIXEL,going=false,counted=false;
+fbq("set","autoConfig",false,PIXEL); /* no automatic button-click events */
+fbq("init",PIXEL);
+fbq("track","PageView");
 
-if(!bot){
-  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
-  fbq("set","autoConfig",false,PIXEL); /* stops automatic button-click events */
-  fbq("init",PIXEL);
-  fbq("track","PageView");
-}
+function already(){try{return counted||!!localStorage.getItem(KEY)}catch(x){return counted}}
 
-/* count only time the page is really on screen */
-setInterval(function(){if(document.visibilityState==="visible")seen+=100},100);
-
-var $=function(id){return document.getElementById(id)};
-$("hp").addEventListener("click",function(e){e.preventDefault();bot=true});
-
-function real(e){return e.isTrusted&&!bot&&document.visibilityState==="visible"}
-["pointerdown","keydown"].forEach(function(t){
-  $("yes").addEventListener(t,function(e){if(e.isTrusted)downAt=Date.now()});
-});
-
-document.querySelectorAll(".join").forEach(function(b){b.addEventListener("click",function(e){
-  if(!real(e))return;
-  $("sheet").hidden=false;openedAt=Date.now();downAt=0;
+/* The link always opens Telegram. These checks only decide whether a Lead is counted. */
+document.querySelectorAll(".join").forEach(function(a){a.addEventListener("click",function(e){
+  if(!e.isTrusted||navigator.webdriver||already())return;
+  if(e.ctrlKey||e.metaKey||e.shiftKey)return;
+  e.preventDefault();
+  if(going)return;
+  going=true;
+  var now=Date.now(),url=a.href;
+  fbq("track","Lead",{},{eventID:"ld_"+now+"_"+Math.random().toString(36).slice(2,8)});
+  /* on slow phones wait up to 1.2s for the pixel, then give the event 250ms to leave */
+  (function wait(){
+    if(fbq.callMethod){counted=true;try{localStorage.setItem(KEY,now)}catch(x){}setTimeout(go,250)}
+    else if(Date.now()-now>1200)go();
+    else setTimeout(wait,50);
+  })();
+  function go(){location.href=url}
 })});
-$("no").addEventListener("click",function(){$("sheet").hidden=true});
-
-$("yes").addEventListener("click",function(e){
-  var now=Date.now();
-  /* needs a real press, made after the question could be read */
-  if(!real(e)||sent||!downAt||now-openedAt<700||seen<2000)return;
-  sent=true;
-  var done=false;
-  try{done=!!localStorage.getItem(KEY)}catch(x){}
-  if(!done&&window.fbq){
-    fbq("track","Lead",{},{eventID:"ld_"+now+"_"+Math.random().toString(36).slice(2,8)});
-    try{localStorage.setItem(KEY,now)}catch(x){}
-  }
-  setTimeout(function(){location.href=LINK},300);
-});
-window.addEventListener("pageshow",function(){sent=false;$("sheet").hidden=true});
+window.addEventListener("pageshow",function(){going=false});
 })();
 </script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1453131946902024&amp;ev=PageView&amp;noscript=1"></noscript>
 </body>
 </html>
